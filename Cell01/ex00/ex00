@@ -1,0 +1,4 @@
+first_name = "Tanakit"
+last_name = "Sesat"
+
+print(first_name, last_name)
