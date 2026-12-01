@@ -1,0 +1,6 @@
+first_name = "Tanakit"
+last_name = "Sesat"
+
+whole_name = last_name + first_name
+
+print(whole_name)
